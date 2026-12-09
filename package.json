@@ -55,7 +55,7 @@
     "commander": "^15.0.0"
   },
   "optionalDependencies": {
-    "tar": "^7.0.1",
+    "tar": "^8.0.5",
     "yauzl": "^3.0.0"
   },
   "devDependencies": {
